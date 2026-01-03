@@ -1,0 +1,5 @@
+{
+  "name": "Zenith Stopwatch Pro",
+  "description": "A high-precision stopwatch application with lap tracking, interactive visualizations, and AI-powered performance insights using Gemini.",
+  "requestFramePermissions": []
+}
